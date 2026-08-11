@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form>
+        <div>
+            Name:
+            <input type="text" name="name">
+        </div>
+        <div>
+            Email:
+            <input type="email" name="email">
+        </div>
+        <div>
+            Roll Number:
+            <input type="text" name="roll" pattern="[0-9]{8}">
+        </div>
+        <div>
+            Branch:
+            <select name="branch">
+                <option>CSE</option>
+                <option>ECE</option>
+            </select>
+        </div>
+        <fieldset>
+            <legend>Year</legend>
+            <input type="radio" name="year" value="1st"> 1st Year
+            <input type="radio" name="year" value="2nd"> 2nd Year
+        </fieldset>
+        <div>
+            Skills:
+            <input type="checkbox" name="skill" value="C++"> C++
+        </div>
+        <div>
+            Bio:
+            <textarea name="bio" rows="5" cols="30"></textarea>
+        </div>
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
